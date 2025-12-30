@@ -132,6 +132,7 @@ class QRApp:
                 messagebox.showerror("Hata", f"QR kod okunurken bir hata oluştu: {e}")
 
 
+
 if __name__ == "__main__":
     root = ttk.Window(themename="flatly")
     app = QRApp(root)
